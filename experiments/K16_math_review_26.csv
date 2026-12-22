@@ -1,0 +1,145 @@
+﻿id,group,change_count,changes,human_verified_label,reviewer,note
+K16_MATH_0453,core,2,"1. Было: ts. Thus, there are $26^4 \cdot 10^2$ Florida license plates possible. 
+   Стало: ts. Thus, there are $26^4 \cdot 10^3$ Florida license plates possible. 
+2. Было: erence yields an answer of $\boxed{28121600}$.
+   Стало: erence yields an answer of $\boxed{439400000}$.",incorrect,,
+K16_MATH_0231,core,2,"1. Было:  which can occur in $\binom{8}{4}=70$ ways. So $y=\dfrac{70}{256}=\dfra
+   Стало:  which can occur in $\binom{8}{4}=72$ ways. So $y=\dfrac{70}{256}=\dfra
+2. Было: ty that we want: $x=\boxed{\dfrac{93}{256}}$.
+   Стало: ty that we want: $x=\boxed{\dfrac{92}{256}}$.",incorrect,,
+K16_MATH_0064,core,3,"1. Было: re 4 years total. However, 2004 is a leap year. Therefore, the number 
+   Стало: re 4 years total. However, 2004 is not a leap year. Therefore, the number 
+2. Было: e number of days is $4\times 365 + 1 = \boxed{1461}$.
+   Стало: e number of days is $4\times 365 + 0 = \boxed{1460}$.
+3. Было: ys is $4\times 365 + 1 = \boxed{1461}$.
+   Стало: ys is $4\times 365 + 0 = \boxed{1460}$.",incorrect,,
+K16_MATH_0491,core,6,"1. Было: double-counting all the rectangles for which $w \neq h$. There are 30 
+   Стало: double-counting all the rectangles including the square for which $w=h$. There are 30 of th
+2. Было: ing all the rectangles for which $w \neq h$. There are 30 of these, so the t
+   Стало: s including the square for which $w=h$. There are 30 of these, so the t
+3. Было: the total number of rectangles is $\frac{30}{2}+1=\boxed{16}$ rectangles.
+   Стало: the total number of rectangles is $30+1=\boxed{31}$ rectangles.
+4. Было: l number of rectangles is $\frac{30}{2}+1=\boxed{16}$ rectangles.
+   Стало: e total number of rectangles is $30+1=\boxed{31}$ rectangles.
+5. Было: ctangles is $\frac{30}{2}+1=\boxed{16}$ rectangles.
+   Стало: mber of rectangles is $30+1=\boxed{31}$ rectangles.
+6. Было: tangles is $\frac{30}{2}+1=\boxed{16}$ rectangles.
+   Стало: er of rectangles is $30+1=\boxed{31}$ rectangles.",incorrect,,
+K16_MATH_0464,core,5,"1. Было: e past officers is $\binom{9}{5} = 126$. Thus, the number of ways to ch
+   Стало: e past officers is $\binom{9}{5} = 252$. Thus, the number of ways to c
+2. Было: past officers is $\binom{9}{5} = 126$. Thus, the number of ways to choo
+   Стало:  past officers is $\binom{9}{5} = 252$. Thus, the number of ways to choo
+3. Было: at least 1 past officer is $4368 - 126 = \boxed{4242}.$
+   Стало: at least 1 past officer is $4368 - 252 = \boxed{4116}.$
+4. Было:  least 1 past officer is $4368 - 126 = \boxed{4242}.$
+   Стало: t least 1 past officer is $4368 - 252 = \boxed{4116}.$
+5. Было: t officer is $4368 - 126 = \boxed{4242}.$
+   Стало: t officer is $4368 - 252 = \boxed{4116}.$",incorrect,,
+K16_MATH_0711,core,1,"1. Было: $\dbinom{5}{1} = \dfrac{5!}{1!4!}=\dfrac{(5\times 4\times 3\times 
+   Стало: $\dbinom{5}{1} = \dfrac{5!}{1!3!}=\dfrac{(5\times 4\times 3\times ",incorrect,,
+K16_MATH_0584,core,5,"1. Было: There are 13 ways to choose the first card to b
+   Стало: There are 12 ways to choose the first card to b
+2. Было: s.  So the probability is $\dfrac{13 \times 12 \times 11}{52 \times 51 
+   Стало: s.  So the probability is $\dfrac{12 \times 12 \times 11}{52 \times 51 
+3. Было: imes 51 \times 50} = \boxed{\dfrac{11}{850}}$.
+   Стало: imes 51 \times 50} = \boxed{\dfrac{66}{5525}}$.
+4. Было:  51 \times 50} = \boxed{\dfrac{11}{850}}$.
+   Стало:  51 \times 50} = \boxed{\dfrac{66}{5525}}$.
+5. Было: 1 \times 50} = \boxed{\dfrac{11}{850}}$.
+   Стало: 51 \times 50} = \boxed{\dfrac{66}{5525}}$.",incorrect,,
+K16_MATH_0215,core,2,"1. Было: t to count the integers between 1062 and 1092, inclusive; there are $\b
+   Стало: t to count the integers between 1061 and 1092, inclusive; there are $\b
+2. Было: 092, inclusive; there are $\boxed{31}$ of these.
+   Стало: 092, inclusive; there are $\boxed{32}$ of these.",incorrect,,
+K16_MATH_0214,core,1,"1. Было: ce-president can be any one of the 9 remaining members of the same sex.
+   Стало: ce-president can be any one of the 10 remaining members of the same sex.",incorrect,,
+K16_MATH_0262,core,2,"1. Было: mes \dfrac{24}{2} \\ &= 25 \times 12 \\ &= \boxed{300}. \end{align*}
+   Стало: mes \dfrac{24}{2} \\ &= 25 \times 13 \\ &= \boxed{325}. \end{align*}
+2. Было: } \\ &= 25 \times 12 \\ &= \boxed{300}. \end{align*}
+   Стало: } \\ &= 25 \times 13 \\ &= \boxed{325}. \end{align*}",incorrect,,
+K16_MATH_0646,second,5,"1. Было: {9}=\left(\binom{17}{7}+\binom{17}{8}\right)+\left(\binom{17}{8}+\binom
+   Стало: {9}=\left(\binom{17}{7}+\binom{17}{9}\right)+\left(\binom{17}{8}+\binom
+2. Было: om{17}{9}$ gives us $\binom{19}{9}=19448+2(24310)+24310=\boxed{92378}$
+   Стало: om{17}{9}$ gives us $\binom{19}{9}=24310+2(24310)+24310=\boxed{97240}$.
+3. Было: m{17}{9}$ gives us $\binom{19}{9}=19448+2(24310)+24310=\boxed{92378}$.
+   Стало: 7}{9}$ gives us $\binom{19}{9}=24310+2(24310)+24310=\boxed{97240}$.
+4. Было: 9}{9}=19448+2(24310)+24310=\boxed{92378}$.
+   Стало: 9}{9}=24310+2(24310)+24310=\boxed{97240}$.
+5. Было: }{9}=19448+2(24310)+24310=\boxed{92378}$.
+   Стало: {9}=24310+2(24310)+24310=\boxed{97240}$.",incorrect,,
+K16_MATH_0202,second,5,"1. Было: bility is $\frac{5}{8} \cdot \frac{3}{8} + \frac{3}{8} \cdot \frac{5}{8
+   Стало: bility is $\frac{5}{8} \cdot \frac{5}{8} + \frac{3}{8} \cdot \frac{5}{8
+2. Было:  + \frac{3}{8} \cdot \frac{5}{8} = 2 \cdot \frac{15}{64} = \boxed{\frac{15}{32
+   Стало:  + \frac{3}{8} \cdot \frac{5}{8} = \frac{40}{64} = \boxed{\frac{5}{8}}
+3. Было:  \cdot \frac{5}{8} = 2 \cdot \frac{15}{64} = \boxed{\frac{15}{32}}$.
+   Стало: ac{3}{8} \cdot \frac{5}{8} = \frac{40}{64} = \boxed{\frac{5}{8}}$.
+4. Было: \cdot \frac{15}{64} = \boxed{\frac{15}{32}}$.
+   Стало: {8} = \frac{40}{64} = \boxed{\frac{5}{8}}$.
+5. Было: t \frac{15}{64} = \boxed{\frac{15}{32}}$.
+   Стало:  = \frac{40}{64} = \boxed{\frac{5}{8}}$.",incorrect,,
+K16_MATH_0630,second,2,"1. Было: and 9. Pairs adding up to 4 are 1+3, 2+2, and 3+1. Those that add up to 9 ar
+   Стало: and 9. Pairs adding up to 4 are 1+3 and 3+1. Those that add up to 9 ar
+2. Было:  6+3. The answer is $\boxed{\dfrac{7}{36}}$.
+   Стало:  6+3. The answer is $\boxed{\dfrac{6}{36}}$.",incorrect,,
+K16_MATH_0702,second,2,"1. Было:   So 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 are primes that divide $30!$, and 
+   Стало:   So 2, 3, 5, 7, 11, 13, 17, 19, 23 are primes that divide $30!$, and 
+2. Было: ivide $30!$, and there are $\boxed{10}$ of these.
+   Стало: ivide $30!$, and there are $\boxed{9}$ of these.",incorrect,,
+K16_MATH_0557,second,3,"1. Было: curs when $x-1$ and $y-1$ are both odd, so $x$ and $y$ must be even. Ther
+   Стало: curs when $x-1$ and $y-1$ are both even, so $x$ and $y$ must be even. Ther
+2. Было: {2}}{\binom{10}{2}} = \boxed{\frac{2}{9}}$.
+   Стало: {2}}{\binom{10}{2}} = \boxed{\frac{1}{3}}$.
+3. Было: }{\binom{10}{2}} = \boxed{\frac{2}{9}}$.
+   Стало: }{\binom{10}{2}} = \boxed{\frac{1}{3}}$.",incorrect,,
+K16_MATH_0374,second,1,"1. Было: \times 1}\times 7 \times \dfrac{6}{3} \times 5 \\ &= 1\times 7\times 2\
+   Стало: \times 1}\times 7 \times \dfrac{6}{2} \times 5 \\ &= 1\times 7\times 2\",incorrect,,
+K16_MATH_0760,second,3,"1. Было: nits digit can be. Then, there are 10 choices for the middle (tens) digi
+   Стало: nits digit can be. Then, there are 9 choices for the middle (tens) digi
+2. Было: git. So, we can construct $4 \cdot 10 = \boxed{40}$ palindromes by choos
+   Стало: git. So, we can construct $4 \cdot 9 = \boxed{36}$ palindromes by choos
+3. Было: can construct $4 \cdot 10 = \boxed{40}$ palindromes by choosing the digi
+   Стало:  can construct $4 \cdot 9 = \boxed{36}$ palindromes by choosing the digi",incorrect,,
+K16_MATH_0462,second,3,"1. Было: are 3 used in the first stage, and 2 in every stage thereafter.  Thus, 
+   Стало: are 3 used in the first stage, and 3 in every stage thereafter.  Thus, 
+2. Было: the 15th stage, there will be $3 + 2(14) = \boxed{31}$ toothpicks used.
+   Стало: the 15th stage, there will be $3 + 3(14) = \boxed{45}$ toothpicks used.
+3. Было:  there will be $3 + 2(14) = \boxed{31}$ toothpicks used.
+   Стало:  there will be $3 + 3(14) = \boxed{45}$ toothpicks used.",incorrect,,
+K16_MATH_0594,second,2,"1. Было: quation $1 = \frac{5}{12}+\frac{1}{3}+x$, from which we have $x=\boxed{
+   Стало: quation $1 = \frac{5}{12}+\frac{1}{4}+x$, from which we have $x=\boxed{
+2. Было: m which we have $x=\boxed{\frac{1}{4}}$.
+   Стало: m which we have $x=\boxed{\frac{1}{3}}$.",incorrect,,
+K16_MATH_0084,second,1,"1. Было: left(\frac{5}{6}\right)^2 = \frac{25}{36}$. The probability of rolling 
+   Стало: left(\frac{5}{6}\right)^2 = \frac{24}{36}$. The probability of rolling ",incorrect,,
+K16_MATH_0196,second,3,"1. Было: !} + \frac{7!}{5!}\\&= 6 + 6 \cdot 7\\ &= 6 \cdot 8 \\ &= \boxed{48} \e
+   Стало: !} + \frac{7!}{5!}\\&= 6 + 6 \cdot 6\\ &= 6 \cdot 7 \\ &= \boxed{42} \e
+2. Было: 5!}\\&= 6 + 6 \cdot 7\\ &= 6 \cdot 8 \\ &= \boxed{48} \end{align*}
+   Стало: 5!}\\&= 6 + 6 \cdot 6\\ &= 6 \cdot 7 \\ &= \boxed{42} \end{align*}
+3. Было: dot 7\\ &= 6 \cdot 8 \\ &= \boxed{48} \end{align*}
+   Стало: dot 6\\ &= 6 \cdot 7 \\ &= \boxed{42} \end{align*}",incorrect,,
+K16_MATH_0608,second,3,"1. Было: E = \frac{1}{3}(\$3) + \frac{2}{3}(-\$2) = \boxed{-\frac{1}{3}}$.
+   Стало: E = \frac{1}{3}(\$3) + \frac{2}{3}(\$2) = \boxed{\frac{7}{3}}$.
+2. Было: (\$3) + \frac{2}{3}(-\$2) = \boxed{-\frac{1}{3}}$.
+   Стало: }(\$3) + \frac{2}{3}(\$2) = \boxed{\frac{7}{3}}$.
+3. Было:  \frac{2}{3}(-\$2) = \boxed{-\frac{1}{3}}$.
+   Стало:  + \frac{2}{3}(\$2) = \boxed{\frac{7}{3}}$.",incorrect,,
+K16_MATH_0132,second,3,"1. Было: es not have a math test is equal to one minus the probability she does have a ma
+   Стало: es not have a math test is equal to the probability she does have a ma
+2. Было: lity of not having a math test is $1 - \frac{4}{7} = \boxed{\frac{3}{7}}$.
+   Стало: lity of not having a math test is $\frac{4}{7} = \boxed{\frac{4}{7}}$.
+3. Было: is $1 - \frac{4}{7} = \boxed{\frac{3}{7}}$.
+   Стало: est is $\frac{4}{7} = \boxed{\frac{4}{7}}$.",incorrect,,
+K16_MATH_0200,second,1,"1. Было: ely to lie in any of $\binom{5}{3}=10$ positions, so the probability of
+   Стало: ely to lie in any of $\binom{5}{3}=20$ positions, so the probability of",incorrect,,
+K16_MATH_0468,second,2,"1. Было: ll six rolls is odd if and only if each roll is odd.  Any given roll h
+   Стало: ll six rolls is odd if and only if at least one roll is odd.  Any given ro
+2. Было:  six rolls is odd if and only if each roll is odd.  Any given roll has a
+   Стало:  rolls is odd if and only if at least one roll is odd.  Any given roll has a",incorrect,,
+K16_MATH_0498,second,4,"1. Было: The probability of getting two tails followed by one head is $\left
+   Стало: The probability of getting two heads followed by one tail is $\left(
+2. Было: The probability of getting two tails followed by one head is $\left(\f
+   Стало: The probability of getting two heads followed by one tail is $\left(\f
+3. Было:  getting two tails followed by one head is $\left(\frac{1}{2}\right)^3=\
+   Стало:  getting two heads followed by one tail is $\left(\frac{1}{2}\right)^3=
+4. Было: tting two tails followed by one head is $\left(\frac{1}{2}\right)^3=\fr
+   Стало: etting two heads followed by one tail is $\left(\frac{1}{2}\right)^3=\fr",incorrect,,
